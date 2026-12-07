@@ -38,8 +38,8 @@ pip install opencv-python
 ## Installation
 
 ```bash
-git clone https://github.com/muralihari04-afk/face-detection.git
-cd face-detection
+git clone https://github.com/muralihari04-afk/Face-Detection-and-tracking-.git
+cd Face-Detection-and-tracking
 pip install opencv-python
 ```
 
